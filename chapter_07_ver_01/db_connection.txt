@@ -1,0 +1,20 @@
+<?php
+//database connection file
+
+    $server = "localhost";
+    $user = "root";
+    $password = "";
+    $db_name = "db_hnd71_web";
+
+//lets build a mysqli object
+$mysqli = new mysqli($server, $user, $password, $db_name);
+
+//making sure the connection is successfull
+if($mysqli->connect_error){
+    die("<span style='color:red:font-weight:bold;'>Connection Failed.!</span>");
+}
+
+//if you reach this area that means connection is successfull
+echo "connection successfull";
+
+?>
